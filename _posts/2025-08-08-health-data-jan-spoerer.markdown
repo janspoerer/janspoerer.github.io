@@ -719,7 +719,8 @@ Ok -- I found one good reason to not publish one's health data -- if the data is
 
 # Blood Donations
 
-* 2026-04-24: Bludspende DRK in der City Galerie (Rotaract Club Siegen)
+* 2026-10-22: Blutspende DRK in der City Galerie (Rotaract Club Siegen)
+* 2026-04-24: Blutspende DRK in der City Galerie (Rotaract Club Siegen)
 * 2025-02-13: Blutspende DRK im Marienkrankenhaus
 
 # Vaccinations
