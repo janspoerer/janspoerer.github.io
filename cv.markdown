@@ -109,7 +109,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
 </p>
 <div style="margin-left: 18px">
 <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-bottom: 6px;">
-    Senior Engineer, DLT Lab
+    Senior Engineer, DLT Lab (Cluster API Banking)
     <span style="float:right; flex-shrink:0; text-align:right;">
         Mar 2023 - Oct 2023
     </span>
