@@ -115,23 +115,43 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
     <span style="float:right; flex-shrink:0; text-align:right;">
       Frankfurt, Germany
     </span>
-</p> <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px">
-    Senior software developer in multiple divisions (full-time until April 2023, then part-time)
+</p> <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-bottom: 0px;">
+    Full-time until April 2023, then part-time
     <span style="float:right; flex-shrink:0; text-align:right;">
         Aug 2020 - Oct 2023
     </span>
-</p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px"> <li style="list-style: none, position: relative; margin-left: -15px">
-  Divisions: DLT Lab, Equity Trading, Trade Post-Processing & Accounting, Advanced Analytics. </li>
-<li style="list-style: none, position: relative; margin-left: -15px"> Created a self-sovereign identity application based on Java Spring Boot and Angular, reducing the processing time and manual effort of Commerzbank employees’ password reset requests.</li>
+</p>
+<div style="margin-left: 18px">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-bottom: 6px;">
+    Senior software developer, Cluster API Banking
+    <span style="float:right; flex-shrink:0; text-align:right;">
+        Mar 2023 - Oct 2023
+    </span>
+</p>
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px">
+    Senior software developer, Cluster Cloud Foundation & DLT Services
+    <span style="float:right; flex-shrink:0; text-align:right;">
+        Feb 2022 - Feb 2023
+    </span>
+</p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
+<li style="list-style: none, position: relative; margin-left: -15px">Created a self-sovereign identity application based on Java Spring Boot and Angular, reducing the processing time and manual effort of Commerzbank employees’ password reset requests.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Hosted the monthly "DLT Affiliate Call" to inform employees on DLT-related activities within the bank. Held knowledge-sharing sessions about crypto/DLT with up to 200 colleagues.</li>
-<li style="list-style: none, position: relative; margin-left: -15px">Supervised and mentored junior software developers, integrating them with peer coding, code reviews, regular
-meetings, structured guidelines, and regular feedback sessions. </li>
+<li style="list-style: none, position: relative; margin-left: -15px">Supervised and mentored junior software developers, integrating them with peer coding, code reviews, regular meetings, structured guidelines, and regular feedback sessions.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Created a full-stack application (based on React.js, Python Flask, Java Spring Boot, and enterprise-internal services) that allows clients to have decentralized identity information signed by Commerzbank.</li>
-<li style="list-style: none, position: relative; margin-left: -15px"> Developed a FIX converter in Java for new FIX connections. FIX converters are used to translate financial messages from other financial companies into one's own data infrastructure. Led to faster onboarding of a new financial counterparty.</li>
-<li style="list-style: none, position: relative; margin-left: -15px">Implemented web UIs using D3.js and React for transaction monitoring (network diagrams).</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Coordinated a request for proposal (RfP): created proposal documents, managed bidder workshops, evaluated proposals, managed internal stakeholders from different divisions, and ensured compliance with internal guidelines.</li>
+</ul>
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 6px">
+    IT trainee (rotational IT graduate program), Group Technology Foundations
+    <span style="float:right; flex-shrink:0; text-align:right;">
+        Aug 2020 - Jan 2022
+    </span>
+</p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
+<li style="list-style: none, position: relative; margin-left: -15px">Divisions: DLT Lab, Equity Trading, Trade Post-Processing & Accounting, Advanced Analytics.</li>
+<li style="list-style: none, position: relative; margin-left: -15px">Developed a FIX converter in Java for new FIX connections. FIX converters are used to translate financial messages from other financial companies into one's own data infrastructure. Led to faster onboarding of a new financial counterparty.</li>
+<li style="list-style: none, position: relative; margin-left: -15px">Implemented web UIs using D3.js and React for transaction monitoring (network diagrams).</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Created a process and data landscape for enterprise-internal data flows. Communicated with various departments to collect recommendations on optimizing the data landscape. Drawn insights about the improvement potential of current data processes.</li>
 </ul>
+</div>
 
 <p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
     <b>21e6 Capital AG (3 years)</b>
@@ -207,16 +227,50 @@ administrators, banks, and execution agents/brokers.</li>
 </ul>
 
 <p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
-    <b>Deloitte Consulting GmbH & KPMG AG</b>
+    <b>Deloitte Consulting GmbH</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       Frankfurt, Germany
     </span>
 </p> <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px">
-    Two financial services consulting internships during the summer
+    Intern, Financial Services Solutions
     <span style="float:right; flex-shrink:0; text-align:right;">
-        May - Aug 2016
+        Jul - Aug 2016
     </span>
-</p>
+</p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
+<li style="list-style: none, position: relative; margin-left: -15px">Supported the project management office and developed the project reporting further.</li>
+<li style="list-style: none, position: relative; margin-left: -15px">Developed an automation tool for quality assurance and further VBA applications.</li>
+</ul>
+
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+    <b>KPMG AG</b>
+    <span style="float:right; flex-shrink:0; text-align:right;">
+      Frankfurt, Germany
+    </span>
+</p> <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px">
+    Intern, Financial Services, Regulatory
+    <span style="float:right; flex-shrink:0; text-align:right;">
+        May - Jun 2016
+    </span>
+</p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
+<li style="list-style: none, position: relative; margin-left: -15px">Contributed to an IT implementation project that established a group-wide financial data warehouse in a German banking group.</li>
+<li style="list-style: none, position: relative; margin-left: -15px">Contributed to the functional design of the data interface between the group's subsidiaries and the financial data warehouse.</li>
+</ul>
+
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+    <b>Flick Gocke Schaumburg Partnerschaft mbB</b>
+    <span style="float:right; flex-shrink:0; text-align:right;">
+      Bonn, Germany
+    </span>
+</p> <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px">
+    Intern, valuation department
+    <span style="float:right; flex-shrink:0; text-align:right;">
+        May - Aug 2015
+    </span>
+</p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
+<li style="list-style: none, position: relative; margin-left: -15px">Created a binomial valuation model from scratch in Excel VBA to value stock options and convertible bonds.</li>
+<li style="list-style: none, position: relative; margin-left: -15px">Conducted market analyses for valuation reports for companies in the energy, textiles and IT sectors.</li>
+<li style="list-style: none, position: relative; margin-left: -15px">Calculated credit spreads using Bloomberg data.</li>
+</ul>
 
 # ![Education Icon]({{ page.image_education }}){: style="float: left; margin-top: 12px; padding-top: 20px; padding: 0px; padding-right: 5px; max-width: 20px"}  Education
 
