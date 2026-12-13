@@ -41,61 +41,47 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
     <span style="float:right; flex-shrink:0; text-align:right;">
       Giessen, Germany
     </span>
-</p> <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px">
-    AI Engineer
+</p> <p style="text-align:left; display:flex; justify-content:flex-end; gap:16px; position: relative; top:-16px; margin-bottom: 0px;">
     <span style="float:right; flex-shrink:0; text-align:right;">
         Mar 2024 - today
     </span>
-</p> <ul 
-    style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px"
-> 
-
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Rolled out Claude Code, now used by 10 developers and 20 formerly non-technical colleagues, and led the AI knowledge transfer: trained colleagues, who now present their own AI workflows to the team.
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Built an AI assistant integrated with the Odoo ERP system.
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Implemented and maintained the internal chatbot (about 20 users). The chatbot has an on-the-fly anonymization and de-anonymization pipeline. Implemented anonymization methods for safe handling of customer data using external AI/LLM APIs.
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Implemented a system for monitoring token usage of 40 users and about 10 technical users, alerting admins and users when certain thresholds are breached.
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Automated internal processes using a suite of custom and open-source MCP servers. Developed Model Context Protocol (MCP) servers to connect to internal databases and other tools. Planned and implemented agents that now automate various open-ended and closed tasks. Unified existing automation processes using an agentic architecture, saving two developer FTEs.
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Utilized a cloud stack based on Amazon Web Service: AWS Lambda functions, AWS ECR, AWS DynamoDB, AWS RDS.
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Created and deployed a beta ChatGPT App to integrate various processes directly into ChatGPT.
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Automated unstructured data processing using AI technologies: AWS Bedrock, AWS Agents (function calling), Anthropic Claude via AWS Bedrock.
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Categorized and visualized about 100,000 documents using AI function calling to evaluate process automation potential.
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Created several React user interfaces that connect to internal databases and to the ERP system (Odoo).
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Implemented an internal feedback platform for evaluating and tracking AI processes (React, Python Flask, DynamoDB, RDS).
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Integrated the Atlassian API (Jira, Confluence) to automate workflows, track progress status, and log progress.
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Prepared AI presentations for other developers to keep the team updated about new technologies and trends.
-  </li>
-  <li style="list-style: none, position: relative; margin-left: -15px">
-    Shaped the corporate digital strategy by steering the above-mentioned ideas in a monthly strategy meeting with the CEO and department heads.
-  </li>
-
-
-
+</p>
+<div style="margin-left: 18px">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-bottom: 6px;">
+    Change Management, AI Enablement, AI Engineering, Strategic Initiatives staff unit
+    <span style="float:right; flex-shrink:0; text-align:right;">
+        Nov 2026 - today
+    </span>
+</p>
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px">
+    AI Engineer, Marketing Technology
+    <span style="float:right; flex-shrink:0; text-align:right;">
+        Feb 2025 - Oct 2026
+    </span>
+</p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
+  <li style="list-style: none, position: relative; margin-left: -15px">Rolled out Claude Code, now used by 10 developers and 20 formerly non-technical colleagues, and led the AI knowledge transfer: trained colleagues, who now present their own AI workflows to the team.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Built an AI assistant integrated with the Odoo ERP system.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Implemented and maintained the internal chatbot (about 20 users). The chatbot has an on-the-fly anonymization and de-anonymization pipeline. Implemented anonymization methods for safe handling of customer data using external AI/LLM APIs.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Implemented a system for monitoring token usage of 40 users and about 10 technical users, alerting admins and users when certain thresholds are breached.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Automated internal processes using a suite of custom and open-source MCP servers. Developed Model Context Protocol (MCP) servers to connect to internal databases and other tools. Planned and implemented agents that now automate various open-ended and closed tasks. Unified existing automation processes using an agentic architecture, saving two developer FTEs.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Created and deployed a beta ChatGPT App to integrate various processes directly into ChatGPT.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Created several React user interfaces that connect to internal databases and to the ERP system (Odoo).</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Implemented an internal feedback platform for evaluating and tracking AI processes (React, Python Flask, DynamoDB, RDS).</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Integrated the Atlassian API (Jira, Confluence) to automate workflows, track progress status, and log progress.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Prepared AI presentations for other developers to keep the team updated about new technologies and trends.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Shaped the corporate digital strategy by steering the above-mentioned ideas in a monthly strategy meeting with the CEO and department heads.</li>
 </ul>
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 6px">
+    Python Engineer, Data Science
+    <span style="float:right; flex-shrink:0; text-align:right;">
+        Mar 2024 - Jan 2025
+    </span>
+</p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
+  <li style="list-style: none, position: relative; margin-left: -15px">Automated unstructured data processing using AI technologies: AWS Bedrock, AWS Agents (function calling), Anthropic Claude via AWS Bedrock.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Categorized and visualized about 100,000 documents using AI function calling to evaluate process automation potential.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Utilized a cloud stack based on Amazon Web Service: AWS Lambda functions, AWS ECR, AWS DynamoDB, AWS RDS.</li>
+</ul>
+</div>
 
 <p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
     <b>University of St. Gallen (HSG), Chair of Data Science and NLP</b>
@@ -123,13 +109,13 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
 </p>
 <div style="margin-left: 18px">
 <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-bottom: 6px;">
-    Senior software developer, Cluster API Banking
+    Senior Engineer, DLT Lab
     <span style="float:right; flex-shrink:0; text-align:right;">
         Mar 2023 - Oct 2023
     </span>
 </p>
 <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px">
-    Senior software developer, Cluster Cloud Foundation & DLT Services
+    Senior Engineer, Cluster Cloud Foundation & DLT Services
     <span style="float:right; flex-shrink:0; text-align:right;">
         Feb 2022 - Feb 2023
     </span>
@@ -327,6 +313,7 @@ using natural language processing (NLP).
   </li><li style="list-style: none, position: relative; margin-left: -15px">Cooperation project with AVS Valuation for text recognition, natural language processing.
   </li><li style="list-style: none, position: relative; margin-left: -15px">Won the ECB/Google Machine Learning Hackathon 2019 as part of a team of five collaborators.</li><li style="list-style: none, position: relative; margin-left: -15px">Developed quantitative trading algorithms in Quantopian.
   </li><li style="list-style: none, position: relative; margin-left: -15px">Master’s thesis: Backtesting of cryptocurrency trading strategies.
+  </li><li style="list-style: none, position: relative; margin-left: -15px">Lecturer for the M.Sc. course “Algorithms & Data Structures” (2022).
 
   </li>
 </ul>
