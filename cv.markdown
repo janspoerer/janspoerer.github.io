@@ -47,29 +47,30 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
     </span>
 </p>
 <div style="margin-left: 18px">
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-bottom: 6px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px">
     Change Management, AI Enablement, AI Engineering, Strategic Initiatives staff unit
     <span style="float:right; flex-shrink:0; text-align:right;">
         Nov 2026 - today
     </span>
-</p>
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px">
+</p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
+  <li style="list-style: none, position: relative; margin-left: -15px">Rolled out Claude Code, now used by 10 developers and 20 formerly non-technical colleagues, and led the AI knowledge transfer: trained colleagues, who now present their own AI workflows to the team.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Implemented a system for monitoring token usage of 40 users and about 10 technical users, alerting admins and users when certain thresholds are breached.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Automated internal processes using a suite of custom and open-source MCP servers. Developed Model Context Protocol (MCP) servers to connect to internal databases and other tools. Planned and implemented agents that now automate various open-ended and closed tasks. Unified existing automation processes using an agentic architecture, saving two developer FTEs.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Prepared AI presentations for other developers to keep the team updated about new technologies and trends.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Shaped the corporate digital strategy by steering the above-mentioned ideas in a monthly strategy meeting with the CEO and department heads.</li>
+</ul>
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 6px">
     AI Engineer, Marketing Technology
     <span style="float:right; flex-shrink:0; text-align:right;">
         Feb 2025 - Oct 2026
     </span>
 </p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
-  <li style="list-style: none, position: relative; margin-left: -15px">Rolled out Claude Code, now used by 10 developers and 20 formerly non-technical colleagues, and led the AI knowledge transfer: trained colleagues, who now present their own AI workflows to the team.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Built an AI assistant integrated with the Odoo ERP system.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Implemented and maintained the internal chatbot (about 20 users). The chatbot has an on-the-fly anonymization and de-anonymization pipeline. Implemented anonymization methods for safe handling of customer data using external AI/LLM APIs.</li>
-  <li style="list-style: none, position: relative; margin-left: -15px">Implemented a system for monitoring token usage of 40 users and about 10 technical users, alerting admins and users when certain thresholds are breached.</li>
-  <li style="list-style: none, position: relative; margin-left: -15px">Automated internal processes using a suite of custom and open-source MCP servers. Developed Model Context Protocol (MCP) servers to connect to internal databases and other tools. Planned and implemented agents that now automate various open-ended and closed tasks. Unified existing automation processes using an agentic architecture, saving two developer FTEs.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Created and deployed a beta ChatGPT App to integrate various processes directly into ChatGPT.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Created several React user interfaces that connect to internal databases and to the ERP system (Odoo).</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Implemented an internal feedback platform for evaluating and tracking AI processes (React, Python Flask, DynamoDB, RDS).</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Integrated the Atlassian API (Jira, Confluence) to automate workflows, track progress status, and log progress.</li>
-  <li style="list-style: none, position: relative; margin-left: -15px">Prepared AI presentations for other developers to keep the team updated about new technologies and trends.</li>
-  <li style="list-style: none, position: relative; margin-left: -15px">Shaped the corporate digital strategy by steering the above-mentioned ideas in a monthly strategy meeting with the CEO and department heads.</li>
 </ul>
 <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 6px">
     Python Engineer, Data Science
