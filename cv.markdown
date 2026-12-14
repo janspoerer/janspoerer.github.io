@@ -307,7 +307,7 @@ using natural language processing (NLP).
   </li><li style="list-style: none, position: relative; margin-left: -15px">Cooperation project with AVS Valuation for text recognition, natural language processing.
   </li><li style="list-style: none, position: relative; margin-left: -15px">Won the ECB/Google Machine Learning Hackathon 2019 as part of a team of five collaborators.</li><li style="list-style: none, position: relative; margin-left: -15px">Developed quantitative trading algorithms in Quantopian.
   </li><li style="list-style: none, position: relative; margin-left: -15px">Master’s thesis: Backtesting of cryptocurrency trading strategies.
-  </li><li style="list-style: none, position: relative; margin-left: -15px">Lecturer for the M.Sc. course “Algorithms & Data Structures” (2022).
+  </li><li style="list-style: none, position: relative; margin-left: -15px">Co-lecturer for the M.Sc. course “Algorithms & Data Structures” (2022).
 
   </li>
 </ul>
