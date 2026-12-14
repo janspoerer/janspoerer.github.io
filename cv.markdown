@@ -108,16 +108,10 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
     </span>
 </p>
 <div style="margin-left: 18px">
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-bottom: 6px;">
-    Senior Engineer, DLT Lab (Cluster API Banking)
-    <span style="float:right; flex-shrink:0; text-align:right;">
-        Mar 2023 - Oct 2023
-    </span>
-</p>
 <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px">
-    Senior Engineer, Cluster Cloud Foundation & DLT Services
+    Senior Engineer, DLT Lab
     <span style="float:right; flex-shrink:0; text-align:right;">
-        Feb 2022 - Feb 2023
+        Feb 2022 - Oct 2023
     </span>
 </p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
 <li style="list-style: none, position: relative; margin-left: -15px">Created a self-sovereign identity application based on Java Spring Boot and Angular, reducing the processing time and manual effort of Commerzbank employees’ password reset requests.</li>
@@ -333,7 +327,7 @@ using natural language processing (NLP).
   </li><li style="list-style: none, position: relative; margin-left: -15px">
     Student assistant for econometrics.
   </li><li style="list-style: none, position: relative; margin-left: -15px">
-      Official tutor for several finance courses.
+      Official tutor for several finance courses (from Sep 2015).
     </li>
 </ul>
 
