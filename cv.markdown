@@ -130,7 +130,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
 <li style="list-style: none, position: relative; margin-left: -15px">Divisions: DLT Lab, Equity Trading, Trade Post-Processing & Accounting, Advanced Analytics.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Developed a FIX converter in Java for new FIX connections. FIX converters are used to translate financial messages from other financial companies into one's own data infrastructure. Led to faster onboarding of a new financial counterparty.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Implemented web UIs using D3.js and React for transaction monitoring (network diagrams).</li>
-<li style="list-style: none, position: relative; margin-left: -15px">Created a process and data landscape for enterprise-internal data flows. Communicated with various departments to collect recommendations on optimizing the data landscape. Drawn insights about the improvement potential of current data processes.</li>
+<li style="list-style: none, position: relative; margin-left: -15px">Created a process and data landscape for enterprise-internal data flows. Communicated with various departments to collect recommendations on optimizing the data landscape. Drew insights about the improvement potential of current data processes.</li>
 </ul>
 </div>
 
