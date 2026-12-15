@@ -114,7 +114,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
 <li style="list-style: none, position: relative; margin-left: -15px">Hosted the monthly "DLT Affiliate Call" to inform employees on DLT-related activities within the bank. Held knowledge-sharing sessions about crypto/DLT with up to 200 colleagues.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Supervised and mentored junior software developers, integrating them with peer coding, code reviews, regular meetings, structured guidelines, and regular feedback sessions.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Created a full-stack application (based on React.js, Python Flask, Java Spring Boot, and enterprise-internal services) that allows clients to have decentralized identity information signed by Commerzbank.</li>
-<li style="list-style: none, position: relative; margin-left: -15px">Coordinated a request for proposal (RfP): created proposal documents, managed bidder workshops, evaluated proposals, managed internal stakeholders from different divisions, and ensured compliance with internal guidelines.</li>
+<li style="list-style: none, position: relative; margin-left: -15px">Coordinated a large tender for crypto compliance software (blockchain analytics, anti-money laundering, cryptography, IT security): organized several workshops with the bidders and aligned many internal departments; two contracts were signed to keep a business-critical process redundant.</li>
 </ul>
 <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 6px">
     IT trainee (rotational IT graduate program), Group Technology Foundations
