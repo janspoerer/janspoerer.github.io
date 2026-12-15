@@ -51,11 +51,11 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
         Nov 2026 - today
     </span>
 </p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
-  <li style="list-style: none, position: relative; margin-left: -15px">Rolled out Claude Code, now used by 10 developers and 20 formerly non-technical colleagues, and led the AI knowledge transfer: trained colleagues, who now present their own AI workflows to the team.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Rolled out Claude Code and led the AI knowledge transfer: trained colleagues, who now present their own AI workflows to the team. Today 10 developers and 20 formerly non-technical colleagues use Claude Code and similar harnesses.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Implemented a system for monitoring token usage of 40 users and about 10 technical users, alerting admins and users when certain thresholds are breached.</li>
-  <li style="list-style: none, position: relative; margin-left: -15px">Automated internal processes using a suite of custom and open-source MCP servers. Developed Model Context Protocol (MCP) servers to connect to internal databases and other tools. Planned and implemented agents that now automate various open-ended and closed tasks. Unified existing automation processes using an agentic architecture, saving two developer FTEs.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Automated internal processes using a suite of custom and open-source MCP servers. Developed Model Context Protocol (MCP) servers to connect to internal databases and other tools. Planned and implemented agents that now automate various open-ended and closed tasks. Unified existing automation processes using an agentic architecture.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Prepared AI presentations for other developers to keep the team updated about new technologies and trends.</li>
-  <li style="list-style: none, position: relative; margin-left: -15px">Shaped the corporate digital strategy by steering the above-mentioned ideas in a monthly strategy meeting with the CEO and department heads.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Shaped the corporate digital strategy by steering the above-mentioned ideas; almost daily exchange with the CEO and meetings with the private-equity investors at each quarterly reporting.</li>
 </ul>
 <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 6px">
     AI Engineer, Marketing Technology
@@ -110,7 +110,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
         Feb 2022 - Oct 2023
     </span>
 </p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
-<li style="list-style: none, position: relative; margin-left: -15px">Created a self-sovereign identity application based on Java Spring Boot and Angular, reducing the processing time and manual effort of Commerzbank employees’ password reset requests.</li>
+<li style="list-style: none, position: relative; margin-left: -15px">Created a self-sovereign identity application based on Java Spring Boot and Angular for Commerzbank employees’ password reset requests.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Hosted the monthly "DLT Affiliate Call" to inform employees on DLT-related activities within the bank. Held knowledge-sharing sessions about crypto/DLT with up to 200 colleagues.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Supervised and mentored junior software developers, integrating them with peer coding, code reviews, regular meetings, structured guidelines, and regular feedback sessions.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Created a full-stack application (based on React.js, Python Flask, Java Spring Boot, and enterprise-internal services) that allows clients to have decentralized identity information signed by Commerzbank.</li>
