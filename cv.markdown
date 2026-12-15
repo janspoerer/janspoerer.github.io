@@ -21,7 +21,7 @@ image_contact: "/assets/icons/contact.png"
 <p style="font-size: 35px; margin-bottom: -2px; margin-top: -15px"> Jan Spörer's CV </p>
 
 <p style="margin-bottom: 30px">
-Jan is an AI and software professional with experience in large corporations and startups. He defended his Ph.D. thesis in computer science at the University of St. Gallen in August 2026.
+I am an AI strategist and engineer with senior experience in enabling organizations in their AI transformation journey. Main focus areas are: data-protection-compliant rollout of AI enablement across departments, implementation of technical solutions, and training of staff in practical and theoretical AI-related concepts.
 </p>
 
 ![Contact Icon]({{ page.image_contact }}){: style="float: left; margin-top: 12px; padding-top: 40px; padding: 0px; padding-right: 15px; max-width: 20px"}
