@@ -51,7 +51,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
         Nov 2026 - today
     </span>
 </p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
-  <li style="list-style: none, position: relative; margin-left: -15px">Rolled out Claude Code and led the AI knowledge transfer: trained colleagues, who now present their own AI workflows to the team. Today 10 developers and 20 formerly non-technical colleagues use Claude Code and similar harnesses.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Rolled out Claude Code and led the AI knowledge transfer: trained colleagues, who now present their own AI workflows to the team. Onboarded 30 developers and non-technical colleagues to Claude Code and taught them to use sandboxed development environments (SSH, Linux, GitHub) so that everybody in our organization can write their own software to ease their workflows.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Implemented a system for monitoring token usage of 40 users and about 10 technical users, alerting admins and users when certain thresholds are breached.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Automated internal processes using a suite of custom and open-source MCP servers. Developed Model Context Protocol (MCP) servers to connect to internal databases and other tools. Planned and implemented agents that now automate various open-ended and closed tasks. Unified existing automation processes using an agentic architecture.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Prepared AI presentations for other developers to keep the team updated about new technologies and trends.</li>
