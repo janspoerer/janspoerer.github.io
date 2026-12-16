@@ -57,7 +57,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
   <li style="list-style: none, position: relative; margin-left: -15px">Prepared AI presentations for other developers to keep the team updated about new technologies and trends.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Shaped the corporate digital strategy by steering the above-mentioned ideas; almost daily exchange with the CEO and meetings with the private-equity investors at each quarterly reporting.</li>
 </ul>
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 6px">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 24px">
     AI Engineer, Marketing Technology
     <span style="float:right; flex-shrink:0; text-align:right;">
         Feb 2025 - Oct 2026
@@ -70,7 +70,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
   <li style="list-style: none, position: relative; margin-left: -15px">Implemented an internal feedback platform for evaluating and tracking AI processes (React, Python Flask, DynamoDB, RDS).</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Integrated the Atlassian API (Jira, Confluence) to automate workflows, track progress status, and log progress.</li>
 </ul>
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 6px">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 24px">
     Python Engineer, Data Science
     <span style="float:right; flex-shrink:0; text-align:right;">
         Mar 2024 - Jan 2025
@@ -116,7 +116,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
 <li style="list-style: none, position: relative; margin-left: -15px">Created a full-stack application (based on React.js, Python Flask, Java Spring Boot, and enterprise-internal services) that allows clients to have decentralized identity information signed by Commerzbank.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Coordinated a large tender for crypto compliance software (blockchain analytics, anti-money laundering, cryptography, IT security): organized several workshops with the bidders and aligned many internal departments; two contracts were signed to keep a business-critical process redundant.</li>
 </ul>
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 6px">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 24px">
     IT trainee (rotational IT graduate program), Group Technology Foundations
     <span style="float:right; flex-shrink:0; text-align:right;">
         Aug 2020 - Jan 2022
