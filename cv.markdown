@@ -65,7 +65,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
   <li style="list-style: none, position: relative; margin-left: -15px">Implemented and maintained the internal chatbot (about 20 users). The chatbot has an on-the-fly anonymization and de-anonymization pipeline. Implemented anonymization methods for safe handling of customer data using external AI/LLM APIs.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Created and deployed a beta ChatGPT App to integrate various processes directly into ChatGPT.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Created several React user interfaces that connect to internal databases and to the ERP system (Odoo).</li>
-  <li style="list-style: none, position: relative; margin-left: -15px">Implemented an internal feedback platform for evaluating and tracking AI processes (React, Python Flask, DynamoDB, RDS).</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Implemented an internal feedback platform for evaluating and tracking AI processes (React, Python Flask, RDS).</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Integrated the Atlassian API (Jira, Confluence) to automate workflows, track progress status, and log progress.</li>
 </ul>
 <p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 15px">
@@ -76,7 +76,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
 </p> <ul style="margin-bottom: -10px; text-align:left; position: relative; top:-27px; padding-left: -10px">
   <li style="list-style: none, position: relative; margin-left: -15px">Automated unstructured data processing using AI technologies: AWS Bedrock, AWS Agents (function calling), Anthropic Claude via AWS Bedrock.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Categorized and visualized about 100,000 documents using AI function calling to evaluate process automation potential.</li>
-  <li style="list-style: none, position: relative; margin-left: -15px">Utilized a cloud stack based on Amazon Web Service: AWS Lambda functions, AWS ECR, AWS DynamoDB, AWS RDS.</li>
+  <li style="list-style: none, position: relative; margin-left: -15px">Utilized a cloud stack based on Amazon Web Service: AWS Lambda functions, AWS ECR, AWS RDS.</li>
 </ul>
 </div>
 
@@ -350,7 +350,7 @@ using natural language processing (NLP).
   <br>
   <br>
 
-  <b>Software engineering:</b> Python/Flask, Java/Spring Boot, React/TypeScript/Angular, SQL/PostgreSQL/MySQL, DynamoDB/MongoDB, Docker/Kubernetes/OpenShift, AWS (Lambda, ECR, RDS, DynamoDB)/GCP, CI/CD, pytest/test-driven development, Git, Linux, LaTeX
+  <b>Software engineering:</b> Python/Flask, Java/Spring Boot, React/TypeScript/Angular, SQL/PostgreSQL/MySQL, MongoDB, Docker/Kubernetes/OpenShift, AWS (Lambda, ECR, RDS)/GCP, CI/CD, pytest/test-driven development, Git, Linux, LaTeX
 
   <br>
   <br>
