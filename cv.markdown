@@ -41,7 +41,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
     <span style="float:right; flex-shrink:0; text-align:right;">
       Giessen, Germany
     </span>
-</p> <p style="text-align:left; position: relative; top:-16px; margin-bottom: 4px; color:#6b6b6b;">
+</p> <p style="text-align:left; position: relative; top:-16px; margin-bottom: 22px; color:#6b6b6b;">
     Mar 2024 - today
 </p>
 <div style="margin-left: 18px">
@@ -100,7 +100,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
     <span style="float:right; flex-shrink:0; text-align:right;">
       Frankfurt, Germany
     </span>
-</p> <p style="text-align:left; position: relative; top:-16px; margin-bottom: 4px; color:#6b6b6b;">
+</p> <p style="text-align:left; position: relative; top:-16px; margin-bottom: 22px; color:#6b6b6b;">
     Aug 2020 - Oct 2023, full-time until April 2023, then part-time
 </p>
 <div style="margin-left: 18px">
