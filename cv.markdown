@@ -41,7 +41,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
     <span style="float:right; flex-shrink:0; text-align:right;">
       Giessen, Germany
     </span>
-</p> <p style="text-align:left; position: relative; top:-16px; margin-bottom: 22px; color:#6b6b6b;">
+</p> <p style="text-align:left; position: relative; top:-16px; margin-bottom: 16px; color:#6b6b6b;">
     Mar 2024 - today
 </p>
 <div style="margin-left: 18px">
@@ -57,7 +57,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
   <li style="list-style: none, position: relative; margin-left: -15px">Prepared AI presentations for other developers to keep the team updated about new technologies and trends.</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Shaped the corporate digital strategy by steering the above-mentioned ideas; almost daily exchange with the CEO and meetings with the private-equity investors at each quarterly reporting.</li>
 </ul>
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 24px">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 15px">
     AI Engineer, Marketing Technology
     <span style="float:right; flex-shrink:0; text-align:right;">
         Feb 2025 - Oct 2026
@@ -70,7 +70,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
   <li style="list-style: none, position: relative; margin-left: -15px">Implemented an internal feedback platform for evaluating and tracking AI processes (React, Python Flask, DynamoDB, RDS).</li>
   <li style="list-style: none, position: relative; margin-left: -15px">Integrated the Atlassian API (Jira, Confluence) to automate workflows, track progress status, and log progress.</li>
 </ul>
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 24px">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 15px">
     Python Engineer, Data Science
     <span style="float:right; flex-shrink:0; text-align:right;">
         Mar 2024 - Jan 2025
@@ -82,7 +82,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
 </ul>
 </div>
 
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; margin-top: 15px;">
     <b>University of St. Gallen (HSG), Chair of Data Science and NLP</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       St. Gallen, Switzerland
@@ -95,12 +95,12 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
 </p>
 
 
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; margin-top: 15px;">
     <b>Commerzbank AG (3 years)</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       Frankfurt, Germany
     </span>
-</p> <p style="text-align:left; position: relative; top:-16px; margin-bottom: 22px; color:#6b6b6b;">
+</p> <p style="text-align:left; position: relative; top:-16px; margin-bottom: 16px; color:#6b6b6b;">
     Aug 2020 - Oct 2023, full-time until April 2023, then part-time
 </p>
 <div style="margin-left: 18px">
@@ -116,7 +116,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
 <li style="list-style: none, position: relative; margin-left: -15px">Created a full-stack application (based on React.js, Python Flask, Java Spring Boot, and enterprise-internal services) that allows clients to have decentralized identity information signed by Commerzbank.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Coordinated a large tender for crypto compliance software (blockchain analytics, anti-money laundering, cryptography, IT security): organized several workshops with the bidders and aligned many internal departments; two contracts were signed to keep a business-critical process redundant.</li>
 </ul>
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 24px">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; position: relative; top:-16px; margin-top: 15px">
     IT trainee (rotational IT graduate program), Group Technology Foundations
     <span style="float:right; flex-shrink:0; text-align:right;">
         Aug 2020 - Jan 2022
@@ -129,7 +129,7 @@ jan.spoerer@whu.edu &#124; +49 171 5395666
 </ul>
 </div>
 
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; margin-top: 15px;">
     <b>21e6 Capital AG (3 years)</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       Pfäffikon, Switzerland
@@ -147,7 +147,7 @@ points as the basis of the fund’s investment strategy.</li>
 administrators, banks, and execution agents/brokers.</li>
 </ul>
 
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; margin-top: 15px;">
     <b>Freelancer (3 years)</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       Nation-wide, Germany
@@ -168,7 +168,7 @@ administrators, banks, and execution agents/brokers.</li>
   </li>
 </ul>
 
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; margin-top: 15px;">
     <b>Sinpex Analytics GmbH (1.5 years)</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       Germany and Switzerland
@@ -185,7 +185,7 @@ administrators, banks, and execution agents/brokers.</li>
   </li>
 </ul>
 
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; margin-top: 15px;">
     <b>Deutsche Beteiligungs AG</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       Frankfurt, Germany
@@ -202,7 +202,7 @@ administrators, banks, and execution agents/brokers.</li>
   </li>
 </ul>
 
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; margin-top: 15px;">
     <b>Deloitte Consulting GmbH</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       Frankfurt, Germany
@@ -217,7 +217,7 @@ administrators, banks, and execution agents/brokers.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Developed an automation tool for quality assurance and further VBA applications.</li>
 </ul>
 
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; margin-top: 15px;">
     <b>KPMG AG</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       Frankfurt, Germany
@@ -232,7 +232,7 @@ administrators, banks, and execution agents/brokers.</li>
 <li style="list-style: none, position: relative; margin-left: -15px">Contributed to the functional design of the data interface between the group's subsidiaries and the financial data warehouse.</li>
 </ul>
 
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; margin-top: 15px;">
     <b>Flick Gocke Schaumburg Partnerschaft mbB</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       Bonn, Germany
@@ -289,7 +289,7 @@ using natural language processing (NLP).
   </li>
 </ul>
 
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; margin-top: 15px;">
     <b>Frankfurt School of Finance & Management</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       Frankfurt, Germany
@@ -308,7 +308,7 @@ using natural language processing (NLP).
   </li>
 </ul>
 
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; margin-top: 15px;">
     <b>WHU – Otto Beisheim School of Management</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       Vallendar, Germany
@@ -327,7 +327,7 @@ using natural language processing (NLP).
     </li>
 </ul>
 
-<p style="text-align:left; display:flex; justify-content:space-between; gap:16px;">
+<p style="text-align:left; display:flex; justify-content:space-between; gap:16px; margin-top: 15px;">
     <b>American University</b>
     <span style="float:right; flex-shrink:0; text-align:right;">
       Washington, D.C., USA
